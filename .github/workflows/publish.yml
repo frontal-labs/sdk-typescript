@@ -70,7 +70,7 @@ jobs:
       # publish.yml — see docs/PUBLISHING.md.
       - name: Create Release Pull Request or Publish
         id: changesets
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           publish-script: bun run release
           version-script: bun run version-packages
